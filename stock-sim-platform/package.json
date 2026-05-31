@@ -1,0 +1,16 @@
+{
+  "name": "a-share-stock-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A mobile-friendly A-share paper trading platform with live quote proxy.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "qlib:export": "python qlib/scripts/qlib_train_export.py"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "UNLICENSED"
+}

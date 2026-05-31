@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: a-share-stock-simulator
+    env: node
+    plan: starter
+    buildCommand: ""
+    startCommand: "npm start"
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production

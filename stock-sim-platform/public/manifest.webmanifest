@@ -1,0 +1,18 @@
+{
+  "name": "A 股模拟交易台",
+  "short_name": "A股交易台",
+  "description": "接入真实 A 股行情的本地模拟交易平台",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eef3f5",
+  "theme_color": "#202a32",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

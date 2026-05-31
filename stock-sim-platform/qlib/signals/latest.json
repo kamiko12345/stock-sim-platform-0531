@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-31T00:00:00.000Z",
+  "model": "Qlib-LightGBM-Alpha158-demo",
+  "horizon": "next_1d_return",
+  "signals": [
+    {
+      "symbol": "sh600519",
+      "score": 0.0152,
+      "rank": 1,
+      "action": "BUY",
+      "confidence": 0.87,
+      "reason": "示例信号：真实训练后会由 scripts/qlib_train_export.py 覆盖"
+    },
+    {
+      "symbol": "sz000001",
+      "score": 0.0041,
+      "rank": 2,
+      "action": "HOLD",
+      "confidence": 0.55,
+      "reason": "示例信号：真实训练后会由 scripts/qlib_train_export.py 覆盖"
+    },
+    {
+      "symbol": "sh600000",
+      "score": -0.0063,
+      "rank": 3,
+      "action": "SELL",
+      "confidence": 0.72,
+      "reason": "示例信号：真实训练后会由 scripts/qlib_train_export.py 覆盖"
+    }
+  ]
+}
